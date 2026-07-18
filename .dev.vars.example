@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development. Never commit real values.
+GOOGLE_API_KEY=replace-me
+API_TOKEN=replace-me
+

@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+marker-pdf==1.10.2
+fastapi==0.115.14
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+

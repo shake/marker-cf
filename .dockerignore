@@ -1,0 +1,11 @@
+.git
+.gitignore
+.wrangler
+.dev.vars
+node_modules
+worker-configuration.d.ts
+*.zip
+__pycache__
+*.py[cod]
+.DS_Store
+
